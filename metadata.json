@@ -1,0 +1,6 @@
+{
+  "name": "ZX Flow",
+  "description": "Interactive live wallpaper studio featuring 15 3D parallax styles, 16 color presets, custom gradients, color animations, and touch ripples.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
